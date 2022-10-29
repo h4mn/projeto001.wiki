@@ -1,4 +1,4 @@
-# Comandos utilizados no tutorial
+# Comandos utilizados no Tutorial de Versionamento com Git
 
 ## git init
 inicializa repositorio
