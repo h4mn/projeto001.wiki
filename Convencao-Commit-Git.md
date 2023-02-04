@@ -6,6 +6,7 @@ A convenção define uma estrutura específica para as mensagens, incluindo info
 
 O objetivo é garantir mensagens de commit claras e fáceis de compreender, manter o histórico do projeto organizado e facilitar o rastreamento de alterações no código ao longo do tempo.
 
+### Estrutura do Commit
 A estruturação da mensagem de commit deve seguir este padrão:
 
 ```
@@ -16,6 +17,7 @@ A estruturação da mensagem de commit deve seguir este padrão:
 [rodapé opcional]
 ```
 
+### Tipos da Estrutura
 Os tipos para comunicar a intenção ao usuário da biblioteca são:
 
 - fix: Um tipo de commit de correção que resolve um problema no código-base.
@@ -27,24 +29,19 @@ Os tipos para comunicar a intenção ao usuário da biblioteca são:
 - perf: Um tipo de commit que melhora a performance do código-base, sem afetar sua funcionalidade.
 - test: Um tipo de commit que adiciona ou melhora os testes para o código-base.
 
+### Escopos a utilizar
 Os possíveis escopos podem ser:
-
 * Front-end: Tarefas relacionadas ao front-end, como o desenvolvimento de interfaces do usuário.
 * Back-end: Tarefas relacionadas ao back-end, como o desenvolvimento de serviços e APIs.
 * Database: Tarefas relacionadas ao banco de dados, como a criação de tabelas e scripts de migração.
 * Infraestrutura: Tarefas que envolvem configuração, manutenção e monitoramento de componentes básicos de uma aplicação.
-* UI: Não especificado.
-* Middleware: Não especificado.
-* Segurança: Não especificado.
-* Rede: Não especificado.
-* Integração com outras APIs: Não especificado.
-* Autenticação e autorização: Não especificado.
-* Gerenciamento de estado: Não especificado.
-* Testes unitários e de integração: Não especificado.
-* Documentação e guias de usuário: Não especificado.
-* Recursos de acessibilidade: Não especificado.
-* Internacionalização (i18n) e localização (L10n): Não especificado.
-* Recursos de performance, escalabilidade e disponibilidade: Não especificado.
+* Middleware: Camada intermediária que conecta o front-end com o back-end, gerenciando requisições e respostas.
+* Segurança: Tarefas relacionadas à garantia da proteção de dados e sistemas.
+* Internacionalização (i18n) e localização (L10n): tarefas relacionadas à adaptação de software para diversos idiomas e regiões.
+* Performance: Tarefas relacionadas a melhoria da performance, escalabilidade e disponibilidade do sistema.
+
+## Exemplos
+
 
 ## Referência
 - Especificação de **Conventional Commits** v1.0.0-beta.4: [https://www.conventionalcommits.org/pt-br/v1.0.0-beta.4/#resumo](https://www.conventionalcommits.org/pt-br/v1.0.0-beta.4/#resumo)
