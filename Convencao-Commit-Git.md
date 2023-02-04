@@ -45,5 +45,7 @@ Os possíveis escopos podem ser:
 
 ## Referência
 - Especificação de **Conventional Commits** v1.0.0-beta.4: [https://www.conventionalcommits.org/pt-br/v1.0.0-beta.4/#resumo](https://www.conventionalcommits.org/pt-br/v1.0.0-beta.4/#resumo)
+- Semantic Versioning 2.0.0: [https://semver.org/](https://semver.org/)
+- Guia de Contribuição do Angular: [https://github.com/angular/angular/blob/68a6a07/CONTRIBUTING.md#commit](https://github.com/angular/angular/blob/68a6a07/CONTRIBUTING.md#commit)
 
 [Conventional Commits]: https://www.conventionalcommits.org/pt-br/v1.0.0-beta.4/#resumo
