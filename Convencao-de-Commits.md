@@ -1,12 +1,10 @@
-## Convenção de Commits
-
 "[Conventional Commits]" é uma convenção para escrever mensagens de commit de forma padronizada, tornando-as claras, concisas e fáceis de entender para todos os membros da equipe.
 
 A convenção define uma estrutura específica para as mensagens, incluindo informações sobre o tipo de alteração, um título claro e descritivo e, opcionalmente, uma descrição detalhada. Além disso, existem regras para uso de letra maiúscula, minúscula, emojis e outros elementos.
 
 O objetivo é garantir mensagens de commit claras e fáceis de compreender, manter o histórico do projeto organizado e facilitar o rastreamento de alterações no código ao longo do tempo.
 
-### Estrutura do Commit
+## Estrutura do Commit
 A estruturação da mensagem de commit deve seguir este padrão:
 
 ```
@@ -17,7 +15,7 @@ A estruturação da mensagem de commit deve seguir este padrão:
 [rodapé opcional]
 ```
 
-### Tipos da Estrutura
+## Tipos da Estrutura
 Os tipos para comunicar a intenção ao usuário da biblioteca são:
 
 - fix: Um tipo de commit de correção que resolve um problema no código-base.
@@ -29,7 +27,7 @@ Os tipos para comunicar a intenção ao usuário da biblioteca são:
 - perf: Um tipo de commit que melhora a performance do código-base, sem afetar sua funcionalidade.
 - test: Um tipo de commit que adiciona ou melhora os testes para o código-base.
 
-### Escopos a utilizar
+## Escopos a utilizar
 Os possíveis escopos podem ser:
 * Módulos: Tarefas relacionadas aos módulos afetados pelo envio do commit.
 * Front-end: Tarefas relacionadas ao front-end, como o desenvolvimento de interfaces do usuário.
