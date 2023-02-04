@@ -42,7 +42,13 @@ Os possíveis escopos podem ser:
 * Performance: Tarefas relacionadas a melhoria da performance, escalabilidade e disponibilidade do sistema.
 
 ## Exemplos
+Commit do tipo **recurso** utilizando **escopo**:
 
+`feat[Importador]: adiciona novo projeto ao FuturaLab`
+
+Commit do tipo **documentação** utilizando **escopo**:
+
+`docs[github.com/h4mn]: documenta o padrão de commit utilizado nos projetos`
 
 ## Referência
 - Especificação de **Conventional Commits** v1.0.0-beta.4: [https://www.conventionalcommits.org/pt-br/v1.0.0-beta.4/#resumo](https://www.conventionalcommits.org/pt-br/v1.0.0-beta.4/#resumo)
