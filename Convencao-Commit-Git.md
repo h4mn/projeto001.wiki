@@ -31,6 +31,7 @@ Os tipos para comunicar a intenção ao usuário da biblioteca são:
 
 ### Escopos a utilizar
 Os possíveis escopos podem ser:
+* Módulos: Tarefas relacionadas aos módulos afetados pelo envio do commit.
 * Front-end: Tarefas relacionadas ao front-end, como o desenvolvimento de interfaces do usuário.
 * Back-end: Tarefas relacionadas ao back-end, como o desenvolvimento de serviços e APIs.
 * Database: Tarefas relacionadas ao banco de dados, como a criação de tabelas e scripts de migração.
