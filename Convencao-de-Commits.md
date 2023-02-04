@@ -9,10 +9,6 @@ A estruturação da mensagem de commit deve seguir este padrão:
 
 ```
 <tipo>[escopo opcional]: <descrição>
-
-[corpo opcional]
-
-[rodapé opcional]
 ```
 
 ## Tipos da Estrutura
